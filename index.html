@@ -59,11 +59,12 @@ section{padding-block:28px}
 .list span{grid-area:2/1}.list time{grid-area:1/2}
 .jobs li{grid-template-columns:minmax(0,1fr)}.jobs time{text-align:left}
 main dl div{grid-template-columns:minmax(0,1fr)}
-dd{gap:0 26px}dd a,.lang{display:inline-flex;align-items:center;min-height:44px}.list a{padding-block:6px}
+dd{gap:0 26px}dd a{display:inline-flex;align-items:center;min-height:44px}.list a{padding-block:6px}
 }
+.lang{display:block;font-size:14px;font-weight:400}
 .addr{display:none}
 @media print{
-.addr{display:inline}
+.addr{display:inline}.lang{font-size:12px}
 :root{color-scheme:light;--bg:#fff;--ink:#111;--soft:#444;--line:#ccc;--green:#111}
 @page{margin:14mm}
 body{font-size:12px}header{background:none}header>div{padding-block:0 8px}
@@ -71,7 +72,7 @@ header>div,main{max-width:none;padding-inline:0}h1{font-size:28px}h2,h3,b,dt{fon
 .links{margin-top:6px}.links a{min-height:0}main{padding-block:0}
 section{grid-template-columns:110px minmax(0,1fr);padding-block:12px}main li,main dl div{padding-block:3px;break-inside:avoid}
 .list li{grid-template-columns:minmax(0,1fr) 170px 80px}.list span,.list time{grid-area:auto}
-.jobs li{grid-template-columns:minmax(0,1fr) auto}.jobs time{text-align:right}main dl div{grid-template-columns:120px minmax(0,1fr)}dd a,.lang{min-height:0}
+.jobs li{grid-template-columns:minmax(0,1fr) auto}.jobs time{text-align:right}main dl div{grid-template-columns:120px minmax(0,1fr)}dd a{min-height:0}
 }
 </style>
 </head>
@@ -114,7 +115,7 @@ section{grid-template-columns:110px minmax(0,1fr);padding-block:12px}main li,mai
 </dl></section>
 
 <section id="writeups"><h2>Write-ups</h2><dl>
-  <div><dt>Proving Grounds</dt><dd data-group="pg"><a href="https://medium.com/@wahyunugroho.sec/craft-walkthrough-offsec-proving-grounds-6654cf81842d">Craft</a><a href="https://medium.com/@wahyunugroho.sec/jacko-walkthrough-offsec-proving-grounds-998ad9fdeba9">Jacko</a><a href="https://medium.com/@wahyunugroho.sec/algernon-walkthrough-offsec-proving-grounds-644669ef7031">Algernon</a><a href="https://medium.com/@wahyunugroho.sec/internal-walkthrough-offsec-proving-grounds-75baf5fe4400">Internal</a><a href="https://medium.com/@wahyunugroho.sec/kevin-walkthrough-offsec-proving-grounds-ddbd1dd8692e">Kevin</a><a href="https://medium.com/@wahyunugroho.sec/payday-walkthrough-offsec-proving-grounds-3e1e449f119f">PayDay</a><a href="https://medium.com/@wahyunugroho.sec/proving-grounds-practice-pelican-walkthrough-adba3ce73296">Pelican</a><a href="https://medium.com/@wahyunugroho.sec/proving-grounds-practice-clamav-walkthrough-85611dbcd271">ClamAV</a><span class="lang">In Indonesian</span></dd></div>
+  <div><dt>Proving Grounds<span class="lang">In Indonesian</span></dt><dd data-group="pg"><a href="https://medium.com/@wahyunugroho.sec/craft-walkthrough-offsec-proving-grounds-6654cf81842d">Craft</a><a href="https://medium.com/@wahyunugroho.sec/jacko-walkthrough-offsec-proving-grounds-998ad9fdeba9">Jacko</a><a href="https://medium.com/@wahyunugroho.sec/algernon-walkthrough-offsec-proving-grounds-644669ef7031">Algernon</a><a href="https://medium.com/@wahyunugroho.sec/internal-walkthrough-offsec-proving-grounds-75baf5fe4400">Internal</a><a href="https://medium.com/@wahyunugroho.sec/kevin-walkthrough-offsec-proving-grounds-ddbd1dd8692e">Kevin</a><a href="https://medium.com/@wahyunugroho.sec/payday-walkthrough-offsec-proving-grounds-3e1e449f119f">PayDay</a><a href="https://medium.com/@wahyunugroho.sec/proving-grounds-practice-pelican-walkthrough-adba3ce73296">Pelican</a><a href="https://medium.com/@wahyunugroho.sec/proving-grounds-practice-clamav-walkthrough-85611dbcd271">ClamAV</a></dd></div>
   <div><dt>Hack The Box</dt><dd data-group="htb"><a href="https://medium.com/@wahyunugroho.sec/write-up-conquering-cicada-on-hack-the-box-85d7896acc9d">Cicada</a></dd></div>
   <div><dt>Networking</dt><dd><a href="https://medium.com/@wahyunugroho.sec/building-a-lan-network-for-a-small-office-in-cisco-packet-tracer-c85590c23ed5">Small-office LAN</a></dd></div>
 </dl><!-- writeups:end --></section>
