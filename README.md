@@ -17,3 +17,5 @@ Stories are grouped by title:
 Example: `Jacko — Walkthrough (OffSec Proving Grounds)` is added as "Jacko" under Proving Grounds.
 
 The sync only adds links. To rename one, edit its text in `index.html`. Run `git pull` before editing, because the sync commits to `main`.
+
+To hide a story, do not just delete its link: the sync would add it again while it is still in the feed. Replace the link with a comment that holds the last part of its URL, such as `<!-- 998ad9fdeba9 -->`.

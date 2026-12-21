@@ -3,6 +3,12 @@ import unittest
 import sync_medium as s
 
 BASE = s.PROFILE + "/"
+# A fixed sample, so edits to index.html can never break these tests.
+PAGE = (
+    '<dl><div><dt>Proving Grounds</dt><dd data-group="pg">'
+    f'<a href="{BASE}jacko-998ad9fdeba9">Jacko</a></dd></div>'
+    '<div><dt>Hack The Box</dt><dd data-group="htb"></dd></div>' + s.END
+)
 
 
 def feed(*items):
@@ -14,7 +20,7 @@ def feed(*items):
 
 class SyncTest(unittest.TestCase):
     def setUp(self):
-        self.page = s.PAGE.read_text(encoding="utf-8")
+        self.page = PAGE
 
     def add(self, *items):
         return s.add_stories(self.page, s.parse_feed(feed(*items)))
