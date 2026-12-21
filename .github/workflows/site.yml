@@ -1,0 +1,60 @@
+name: Sync Medium and deploy
+
+on:
+  push:
+    branches: [main]
+  schedule:
+    - cron: "23 1 * * *" # every day at 08:23 WIB
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+concurrency:
+  group: site
+  cancel-in-progress: false
+
+jobs:
+  site:
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deploy.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          ref: main
+
+      - name: Test the sync script
+        run: python3 scripts/test_sync_medium.py
+
+      - name: Add new Medium stories
+        id: sync
+        continue-on-error: true
+        run: python3 scripts/sync_medium.py
+
+      - name: Commit the change
+        run: |
+          if ! git diff --quiet -- index.html; then
+            git config user.name "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git commit -m "Add new Medium write-ups" -- index.html
+            git push
+          fi
+
+      - name: Collect the site files
+        run: mkdir _site && cp index.html og.png _site/
+
+      - uses: actions/configure-pages@v6
+      - uses: actions/upload-pages-artifact@v5
+      - uses: actions/deploy-pages@v5
+        id: deploy
+
+      # The site is already deployed here. Failing makes GitHub send an email.
+      - name: Report a failed Medium sync
+        if: steps.sync.outcome == 'failure'
+        run: |
+          echo "::error::Could not read the Medium feed. The site still shows the previous list."
+          exit 1

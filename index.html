@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Wahyu Nugroho</title>
+<meta name="claude:search" content="Personal portfolio and resume site of a penetration tester in Jakarta. Lists work experience, links to lab write-ups, a GitHub project, certifications with credential links, skills, training and contact links. Simple dark single-column layout with a violet header and green links. Also known as an online CV or resume page.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Penetration tester for web, API and mobile apps, based in Jakarta, Indonesia.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%2343367c'/%3E%3Cpath d='M6 10l5 13 5-11 5 11 5-13' fill='none' stroke='%23fff' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Wahyu Nugroho">
+<meta property="og:description" content="Penetration tester for web, API and mobile apps, based in Jakarta, Indonesia.">
+<meta property="og:url" content="https://wahyunugroho-lab.github.io/">
+<meta property="og:image" content="https://wahyunugroho-lab.github.io/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@400..700&display=swap">
+<style>
+:root{color-scheme:dark;--bg:#0d1016;--ink:#f3f4f7;--soft:#a3a9b8;--line:#252a35;--green:#2fd07a;--violet:#43367c}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 Archivo,"Segoe UI",Arial,sans-serif;overflow-x:clip}
+h1,h2,h3,p,ul,dl,dd{margin:0;padding:0}ul{list-style:none}
+h1{font-size:clamp(34px,4.4vw,46px);line-height:1.1;font-weight:700;letter-spacing:-.02em}
+h2{font-size:18px;line-height:24px;font-weight:700}
+h3,b,dt{font-size:16px;font-weight:600}
+a{color:inherit;text-decoration:none}
+a:hover{text-decoration:underline;text-underline-offset:4px}
+a:focus-visible{outline:2px solid var(--green);outline-offset:3px}
+header>div,main{max-width:1072px;margin:auto;padding-inline:max(16px,env(safe-area-inset-left,0px))}
+
+header{background:radial-gradient(circle at 1px 1px,#ffffff1a 1.2px,transparent 1.4px) 0 0/14px 14px,linear-gradient(115deg,#54459a,var(--violet) 30%,#231d42 65%,var(--bg))}
+header>div{padding-block:clamp(40px,4.5vw,56px) 24px}
+.role{font-size:18px;margin-top:10px}.place{margin-top:4px;color:#d9d3ea}
+.links{display:flex;flex-wrap:wrap;gap:0 28px;margin-top:14px}
+.links a{display:flex;align-items:center;min-height:44px;font-weight:600}
+
+main{padding-block:12px 56px}
+section{display:grid;grid-template-columns:190px minmax(0,1fr);gap:14px 32px;padding-block:36px}
+section+section{border-top:1px solid var(--line)}
+main a{color:var(--green);font-weight:600;text-decoration:underline 1px #2fd07a80;text-underline-offset:5px}main a:hover{text-decoration:underline 2px var(--green)}
+main li,main dl div{display:grid;gap:0 24px;padding-block:7px;align-items:baseline}
+main li:first-child,main dl div:first-child{padding-top:0}
+main li:last-child,main dl div:last-child{padding-bottom:0}
+.list li{grid-template-columns:minmax(0,1fr) 216px 100px}
+.jobs li{grid-template-columns:minmax(0,1fr) auto;padding-block:11px}
+.jobs p{grid-column:1;max-width:60ch;margin-top:4px;text-wrap:pretty}
+main dl div{grid-template-columns:150px minmax(0,1fr)}
+dd{display:flex;flex-wrap:wrap;gap:4px 22px}
+span,time,dd,.jobs p{color:var(--soft)}
+time{text-align:right;white-space:nowrap;font-variant-numeric:tabular-nums}
+
+@media(max-width:860px){section{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:620px){
+section{padding-block:28px}
+.list li{grid-template-columns:minmax(0,1fr) auto}
+.list span{grid-area:2/1}.list time{grid-area:1/2}
+.jobs li{grid-template-columns:minmax(0,1fr)}.jobs time{text-align:left}
+main dl div{grid-template-columns:minmax(0,1fr)}
+dd{gap:0 26px}dd a,.lang{display:inline-flex;align-items:center;min-height:44px}.list a{padding-block:6px}
+}
+@media print{
+:root{color-scheme:light;--bg:#fff;--ink:#111;--soft:#444;--line:#ccc;--green:#111}
+@page{margin:14mm}
+body{font-size:12px}header{background:none}header>div{padding-block:0 8px}
+header>div,main{max-width:none;padding-inline:0}h1{font-size:28px}h2,h3,b,dt{font-size:13px}.role{font-size:14px;margin-top:6px}.place{color:var(--soft)}
+.links{margin-top:6px}.links a{min-height:0}main{padding-block:0}
+section{grid-template-columns:110px minmax(0,1fr);padding-block:12px}main li,main dl div{padding-block:3px;break-inside:avoid}
+.list li{grid-template-columns:minmax(0,1fr) 170px 80px}.list span,.list time{grid-area:auto}
+.jobs li{grid-template-columns:minmax(0,1fr) auto}.jobs time{text-align:right}main dl div{grid-template-columns:120px minmax(0,1fr)}dd a,.lang{min-height:0}
+}
+</style>
+</head>
+<body>
+<header><div>
+  <h1>Wahyu Nugroho</h1>
+  <p class="role">Penetration tester for web, API and mobile apps</p>
+  <p class="place">Jakarta, Indonesia</p>
+  <div class="links"><a href="mailto:wahyunugroho.sec@gmail.com">wahyunugroho.sec@gmail.com</a><a href="https://www.linkedin.com/in/wahyu-nugroho-sec">LinkedIn</a><a href="https://github.com/wahyunugroho-lab">GitHub</a><a href="https://medium.com/@wahyunugroho.sec">Medium</a><a href="https://portal.offsec.com/public-profile/de3ef6cf-7576-47dd-8e6a-1cd710848ca7">OffSec</a><a href="https://app.hackthebox.com/public/users/2240412">Hack The Box</a></div>
+</div></header>
+
+<main>
+<section id="experience"><h2>Experience</h2><ul class="jobs">
+  <li><h3>Security Analyst / Penetration Tester</h3><time>Dec 2025 – present</time><p>Test web and Android applications, validate the vulnerabilities found, and report them with risk ratings and remediation advice.</p></li>
+  <li><h3>Network Security Engineer</h3><time>May 2025 – Nov 2025</time><p>Managed firewall policies, reviewed rules and logs, and documented configuration changes.</p></li>
+  <li><h3>SOC Analyst</h3><time>Nov 2023 – Apr 2025</time><p>Monitored and triaged alerts, investigated incidents, and escalated complex cases to Tier&nbsp;2.</p></li>
+  <li><h3>System Administrator</h3><time>Sep 2022 – Oct 2023</time><p>Managed company devices with Citrix Unified Endpoint Management, including app deployment and compliance.</p></li>
+</ul></section>
+
+<section id="certifications"><h2>Certifications</h2><ul class="list">
+  <li><a href="https://certs.ine.com/b86bc408-195d-4f1a-9bad-0deca89aed1b">Web Application Penetration Tester eXtreme (eWPTX)</a><span>INE Security</span><time>2026</time></li>
+  <li><a href="https://labs.cyberwarfare.live/credential/achievement/69e208c7c705942f0b443fb6">Certified Red Team Analyst (CRTA)</a><span>CyberWarFare Labs</span><time>2026</time></li>
+  <li><a href="https://certs.ine.com/05666970-524b-412e-8363-529d7a78fd15">Junior Penetration Tester (eJPT)</a><span>INE Security</span><time>2026</time></li>
+  <li><a href="https://www.credly.com/badges/96e87f8f-0edc-455b-a962-e03cdb45e6b2">Certified Security Administrator (CCSA)</a><span>Check Point</span><time>2024</time></li>
+  <li><a href="https://www.credly.com/badges/5a614483-fb0b-4125-8e96-467f6da1e810">CCNA Cybersecurity</a><span>Cisco</span><time>2024</time></li>
+</ul></section>
+
+<section id="recognition"><h2>Recognition</h2><ul class="list">
+  <li><a href="https://www.linkedin.com/feed/update/urn:li:activity:7330955537758507008/">Appreciation for responsible disclosure</a><span>KPK, Indonesia</span><time>2025</time></li>
+</ul></section>
+
+<section id="skills"><h2>Skills</h2><dl>
+  <div><dt>Web</dt><dd>Burp Suite, OWASP Top 10, API security testing</dd></div>
+  <div><dt>Mobile</dt><dd>JADX, Frida, Objection</dd></div>
+  <div><dt>Network</dt><dd>Nmap, Nessus, Wireshark</dd></div>
+  <div><dt>Scripting</dt><dd>Python, Bash, PowerShell</dd></div>
+  <div><dt>Monitoring</dt><dd>SentinelOne, McAfee ESM, Imperva WAF</dd></div>
+  <div><dt>Firewalls</dt><dd>Palo Alto, Fortinet, Check Point</dd></div>
+  <div><dt>Systems</dt><dd>Linux, Windows Server</dd></div>
+</dl></section>
+
+<section id="writeups"><h2>Write-ups</h2><dl>
+  <div><dt>Proving Grounds</dt><dd data-group="pg"><a href="https://medium.com/@wahyunugroho.sec/jacko-walkthrough-offsec-proving-grounds-998ad9fdeba9">Jacko</a><a href="https://medium.com/@wahyunugroho.sec/algernon-walkthrough-offsec-proving-grounds-644669ef7031">Algernon</a><a href="https://medium.com/@wahyunugroho.sec/internal-walkthrough-offsec-proving-grounds-75baf5fe4400">Internal</a><a href="https://medium.com/@wahyunugroho.sec/kevin-walkthrough-offsec-proving-grounds-ddbd1dd8692e">Kevin</a><a href="https://medium.com/@wahyunugroho.sec/payday-walkthrough-offsec-proving-grounds-3e1e449f119f">PayDay</a><a href="https://medium.com/@wahyunugroho.sec/proving-grounds-practice-pelican-walkthrough-adba3ce73296">Pelican</a><a href="https://medium.com/@wahyunugroho.sec/proving-grounds-practice-clamav-walkthrough-85611dbcd271">ClamAV</a><span class="lang">In Indonesian</span></dd></div>
+  <div><dt>Hack The Box</dt><dd data-group="htb"><a href="https://medium.com/@wahyunugroho.sec/write-up-conquering-cicada-on-hack-the-box-85d7896acc9d">Cicada</a></dd></div>
+  <div><dt>Networking</dt><dd><a href="https://medium.com/@wahyunugroho.sec/building-a-lan-network-for-a-small-office-in-cisco-packet-tracer-c85590c23ed5">Small-office LAN</a></dd></div>
+</dl><!-- writeups:end --></section>
+
+<section id="project"><h2>Project</h2><dl>
+  <div><dt><a href="https://github.com/wahyunugroho-lab/pentest-notes">pentest-notes</a></dt><dd>Pentest notes and cheatsheets by topic, in Indonesian</dd></div>
+</dl></section>
+
+<section id="training"><h2>Training</h2><ul class="list">
+  <li><b>Proving Grounds Practice</b><span>OffSec</span><time>Ongoing</time></li>
+  <li><b>Penetration Tester path</b><span>HTB Academy</span><time>Ongoing</time></li>
+  <li><b>Penetration Testing Student</b><span>INE Security</span><time>2026</time></li>
+  <li><b>Are You Ready to be Pentester</b><span>Redlimit (Meta4Sec)</span><time>2025</time></li>
+  <li><b>Web Penetration Testing</b><span>Cyber Academy Indonesia</span><time>2025</time></li>
+  <li><b>Cyber Security Engineer bootcamp</b><span>Merdeka Siber</span><time>2025</time></li>
+  <li><b>CyberOps Associate</b><span>Cisco Networking Academy</span><time>2024</time></li>
+  <li><b>CCNA 200-301 course</b><span>ID-Networkers</span><time>2023</time></li>
+  <li><b>VMware vSphere</b><span>ID-Networkers</span><time>2023</time></li>
+</ul></section>
+
+<section id="education"><h2>Education</h2><ul class="list">
+  <li><b>Informatics Engineering</b><span>ITB Swadharma Jakarta</span><time>2019 – 2023</time></li>
+</ul></section>
+</main>
+</body>
+</html>
