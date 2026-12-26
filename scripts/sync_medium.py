@@ -15,7 +15,7 @@ FEED = "https://medium.com/feed/@wahyunugroho.sec"
 PAGE = Path(__file__).resolve().parent.parent / "index.html"
 
 # (text to look for in the title, value of data-group in index.html)
-GROUPS = [("proving grounds", "pg"), ("hack the box", "htb")]
+GROUPS = [("proving grounds", "pg"), ("hack the box", "htb"), ("mobile hacking lab", "mhl")]
 OTHER_ROW = '  <div><dt>Other</dt><dd data-group="other"></dd></div>\n'
 END = "</dl><!-- writeups:end -->"
 

@@ -7,7 +7,8 @@ BASE = s.PROFILE + "/"
 PAGE = (
     '<dl><div><dt>Proving Grounds</dt><dd data-group="pg">'
     f'<a href="{BASE}jacko-998ad9fdeba9">Jacko</a></dd></div>'
-    '<div><dt>Hack The Box</dt><dd data-group="htb"></dd></div>' + s.END
+    '<div><dt>Hack The Box</dt><dd data-group="htb"></dd></div>'
+    '<div><dt>Mobile Hacking Lab</dt><dd data-group="mhl"></dd></div>' + s.END
 )
 
 
@@ -29,6 +30,11 @@ class SyncTest(unittest.TestCase):
         page, added = self.add(("Nickel — Walkthrough (OffSec Proving Grounds)", BASE + "nickel-aaaaaaaaaaaa"))
         self.assertEqual(added, ["Nickel"])
         self.assertIn(f'<dd data-group="pg"><a href="{BASE}nickel-aaaaaaaaaaaa">Nickel</a>', page)
+
+    def test_mobile_hacking_lab_story_gets_its_own_row(self):
+        page, added = self.add(("Strings — Walkthrough (Mobile Hacking Labs)", BASE + "strings-abababababab"))
+        self.assertEqual(added, ["Strings"])
+        self.assertIn(f'<dd data-group="mhl"><a href="{BASE}strings-abababababab">Strings</a>', page)
 
     def test_known_story_is_skipped(self):
         page, added = self.add(("Jacko— Walkthrough (OffSec Proving Grounds)", BASE + "renamed-998ad9fdeba9"))
